@@ -18,9 +18,11 @@
 
 ## التسطيب
 1. على البوكس نزّل تطبيق **Downloader** من Play Store.
-2. اكتب فيه رابط آخر نسخة:
-   `https://github.com/EngineerAhmedAbass/box-booster/releases/latest/download/BoxBooster.apk`
+2. اكتب فيه الكود: **`5010517`**
+   (أو الرابط الكامل: `https://github.com/EngineerAhmedAbass/box-booster/releases/latest/download/BoxBooster.apk`)
 3. سطّبه (لو طلب، اسمح لـ Downloader بتثبيت تطبيقات من مصادر غير معروفة).
+
+الكود والرابط دايمًا بيجيبوا آخر نسخة.
 
 ## الإعداد (مرة واحدة)
 1. **Settings ← System ← About** ← دوس على **Android TV OS build** سبع مرات.
